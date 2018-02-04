@@ -1,1 +1,1 @@
-Copyright, Rutger Kirkels
+&copy; Rutger Kirkels
