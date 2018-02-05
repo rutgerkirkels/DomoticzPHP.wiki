@@ -18,5 +18,11 @@ $allDevices = $client->getDevices();
 // Get a single device by idx
 $idx = 10; // You can lookup the IDX of a device in the Domoticz settings -> Devices
 $specificDevice = $client->getDeviceByIdx($idx)
+
+// Get the name of the device
+$deviceName = $specificDevice->getName();
+
+// Check if the device is turned on
+$turnedOn = $specificDevice->isOn(); // Returns TRUE if turned on, otherwise FALSE
 ?>
 ```
