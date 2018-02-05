@@ -7,3 +7,16 @@ use rutgerkirkels\DomoticzPHP\Client;
 $client = new Client('<domoticz_api_host>',<username>, <password>);
 ?>
 ```
+
+Devices can be retrieved as an array or as a single device (by idx):
+
+```
+<?php
+// Get all devices
+$allDevices = $client->getDevices();
+
+// Get a single device by idx
+$idx = 10; // You can lookup the IDX of a device in the Domoticz settings -> Devices
+$specificDevice = $client->getDeviceByIdx($idx)
+?>
+```
